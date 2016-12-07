@@ -1,1 +1,3 @@
-working directory, staging area y Git directory(repository)
+#Cuales son los estados de Git?
+
+##working directory, staging area y Git directory(repository)
