@@ -1,0 +1,1 @@
+working directory, staging area y Git directory(repository)
